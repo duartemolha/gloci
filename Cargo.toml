@@ -27,7 +27,7 @@ noodles-csi = "0.62"
 noodles-tabix = "0.68"
 noodles-core = "0.21"
 noodles-sam = "0.93"
-noodles-bam = "0.98"
+noodles-bam = "0.99"
 noodles-cram = { version = "0.102", features = ["libdeflate"] }
 noodles-fasta = "0.68"
 coitrees = "0.4"
